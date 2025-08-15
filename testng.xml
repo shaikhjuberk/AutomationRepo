@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test verbose="2" preserve-order="true" name="C:/Users/MindSpark Studio/IdeaProjects/MavenProject">
+        <classes>
+            <class name="TestNG.AnnotationExample">
+                <methods>
+                    <include name="case1"/>
+                    <include name="case2"/>
+                    <include name="case3"/>
+                    <include name="case4"/>
+                </methods>
+            </class>
+            <!--<class name="TestNG.BasicOfTestNG">
+                <methods>
+                    <include name="testCase1"/>
+                    <include name="testCase2"/>
+                </methods>
+            </class>
+            <class name="TestNG.DependOnMethoExample">
+                <methods>
+                    <include name="verifyLogin"/>
+                    <include name="verifyHomePage"/>
+                    <include name="AccountCreation"/>
+                </methods>
+            </class>
+            <class name="TestNG.HirarchiInAnnotation">
+                <methods>
+                    <include name="testCase1"/>
+                    <include name="testCase2"/>
+                </methods>
+            </class>
+            <class name="TestNG.InvocationCountParameter">
+                <methods>
+                    <include name="testCheck"/>
+                </methods>
+            </class>-->
+            <class name="TestNG.PriorityExample">
+                <methods>
+                    <include name="testZ"/>
+                    <include name="testB"/>
+                    <include name="test"/>
+                    <include name="testM"/>
+                    <include name="testY"/>
+                    <include name="testM2"/>
+                    <include name="testM3"/>
+                 <!--   <include name="testP"/>-->
+                    <include name="testA"/>
+                    <exclude name="testPriorityC"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>

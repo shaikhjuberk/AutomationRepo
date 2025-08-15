@@ -1,0 +1,13 @@
+package Maven;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class MavenBaseTestCase {
+    public static void main(String[] args) {
+        WebDriver driver = new ChromeDriver();
+        driver.get("https://edso.in/contact_us/");
+        driver.close();
+
+    }
+}
